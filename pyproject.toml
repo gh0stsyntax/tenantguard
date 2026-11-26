@@ -1,0 +1,23 @@
+[project]
+name = "tenantguard"
+version = "0.1.0"
+description = "A multi-tenant API where PostgreSQL row-level security keeps tenants apart: fail-closed policies, transaction-local tenant context, pooled connections, JWT auth, hash-chained audit log."
+requires-python = ">=3.10"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Nico Vogel" }]
+dependencies = ["fastapi>=0.110", "pyjwt>=2.8", "psycopg[binary,pool]>=3.1"]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "httpx>=0.27"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
+testpaths = ["tests"]
