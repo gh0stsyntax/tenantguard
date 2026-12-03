@@ -1,6 +1,6 @@
 # tenantguard
 
-[![tests](https://github.com/gh0stsyntax/tenantguard/actions/workflows/tests.yml/badge.svg)](https://github.com/gh0stsyntax/tenantguard/actions/workflows/tests.yml)
+[![tests](https://github.com/fn-nico/tenantguard/actions/workflows/tests.yml/badge.svg)](https://github.com/fn-nico/tenantguard/actions/workflows/tests.yml)
 
 *A multi-tenant API where the database - not the application code - keeps tenants apart.*
 
